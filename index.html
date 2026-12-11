@@ -879,11 +879,18 @@
   /* 2026-12-11b: author block reorder and type sizes */
   .author .by{ font-family:"Playfair Display",serif; font-size:18px; font-weight:600; letter-spacing:normal; text-transform:none; color:var(--text); }
   .author a.li, .author a.mail{ font-size:16px; letter-spacing:.04em; }
-  .author .avail{ grid-row:2; }
-  .author .auth{ grid-row:3; }
-  .author .ventures{ grid-row:4; margin-top:4px; }
-  .author .li-row{ grid-row:5; }
   .author .avail .where{ font-family:"DM Sans",sans-serif; font-size:12px; font-weight:700; letter-spacing:.12em; text-transform:uppercase; color:var(--amber); }
+
+  /* 2026-12-11c: right column as three blocks, tight inside, spread to the bio height */
+  .author .author-side{ display:flex; flex-direction:column; align-items:center; text-align:center; gap:18px; }
+  .author .author-side .avail, .author .author-side .auth, .author .author-side .ventures, .author .author-side .li-row{ margin:0; text-align:center; text-align-last:center; }
+  .author .author-side .avail{ line-height:1.3; margin-bottom:2px; }
+  .author .author-side .auth{ line-height:1.35; }
+  .author .author-side .ventures .v-label{ margin:0 0 2px; }
+  @media (min-width: 1000px){
+    .author .role{ grid-row:2; }
+    .author .author-side{ grid-column:2; grid-row:2; align-self:stretch; justify-content:space-between; gap:0; }
+  }
 </style>
 
 <div class="wrap" role="main" lang="en">
@@ -950,13 +957,17 @@
   <aside class="author" id="author" lang="en" aria-label="About the author">
     <h2 class="by h2r">Made by Victor Frutos Juárez</h2>
     <p class="role">Business development professional with more than 20 years across the Architecture, Engineering &amp; Construction (AEC) value chain, including more than 12 years in commercial roles leading client development, pursuits, capture and proposals. Chartered Civil Engineer (UK) and MBA who moved from structural engineering into commercial leadership, combining technical credibility with strategic accounts, partnerships, complex bids and contract negotiation.</p>
-    <p class="avail"><span class="where">Based in the San Francisco Bay Area</span></p>
-    <p class="auth">Authorized to work in the U.S. No employer sponsorship required</p>
-    <p class="ventures"><span class="v-label">Creator and developer of</span>
-      <a href="https://expoversal.com" target="_blank" rel="noopener">expoversal.com</a>
-      <a href="https://fitoutpost.com" target="_blank" rel="noopener">fitoutpost.com</a>
+    <div class="author-side">
+      <div class="side-grp">
+      <p class="avail"><span class="where">Based in the San Francisco Bay Area</span></p>
+      <p class="auth">Authorized to work in the U.S. No employer sponsorship required</p>
+      </div>
+      <p class="ventures"><span class="v-label">Creator and developer of</span>
+        <a href="https://expoversal.com" target="_blank" rel="noopener">expoversal.com</a>
+        <a href="https://fitoutpost.com" target="_blank" rel="noopener">fitoutpost.com</a>
     </p>
-    <div class="li-row"><a class="li" id="authorLink" href="https://www.linkedin.com/in/victorfjuarez" target="_blank" rel="noopener" hidden>Connect on LinkedIn</a><a class="mail" href="mailto:thebdgame@outlook.com">thebdgame@outlook.com</a></div>
+      <div class="li-row"><a class="li" id="authorLink" href="https://www.linkedin.com/in/victorfjuarez" target="_blank" rel="noopener" hidden>Connect on LinkedIn</a><a class="mail" href="mailto:thebdgame@outlook.com">thebdgame@outlook.com</a></div>
+    </div>
   </aside>
   <section class="samples" id="sample-cards" aria-labelledby="samplesH"><details><summary><h2 class="h2r" id="samplesH">Twelve cards from the deck</h2></summary><p class="samples-intro">Every card in Best and Final has four versions: what the industry says on LinkedIn, what it says on WhatsApp, the Mentor&rsquo;s advice if the card lands upright and the post-mortem if it lands reversed. Here are twelve of the 250, from the bid/no-bid decision to the best and final offer.</p><div class="sample-grid"><article class="sample" style="--sc:var(--wa-sky)"><p class="s-meta">MA-08 · Universal Business Development</p><h3>The Bid Manager</h3><p><b>Post-mortem:</b> Waking up the next day to realize you left placeholder text reading ‘[INSERT WINNING LIE HERE]’ on page four.</p><p><b>The Mentor:</b> Lock a realistic submission schedule with internal deadlines at least 48 hours before the actual deadline. Heroics are a symptom of a plan that failed earlier.</p></article><article class="sample" style="--sc:var(--wa-sky)"><p class="s-meta">MA-06 · Universal Business Development</p><h3>The Pipeline</h3><p><b>Post-mortem:</b> The pipeline reaches $200m. Revenue reaches $20m. Everyone discovers that percentages are not money.</p><p><b>The Mentor:</b> Keep every opportunity tagged by stage, value, owner, next action and probability.</p></article><article class="sample" style="--sc:var(--wa-sky)"><p class="s-meta">MA-10 · Universal Business Development</p><h3>Bid / No-Bid</h3><p><b>Post-mortem:</b> The one time you say ‘No-Bid’, the client changes their mind, awards it without a tender, and your competitor makes a good profit.</p><p><b>The Mentor:</b> Assess strategic fit, probability, competition, client access, resources, commercial value and delivery risk before committing.</p></article><article class="sample" style="--sc:var(--wa-yellow)"><p class="s-meta">TN-28 · Pursuit &amp; Procurement</p><h3>The Best and Final Offer (BAFO)</h3><p><b>Post-mortem:</b> Gives away another 5 percent because procurement says everyone else is doing it. Nobody knows whether that is true.</p><p><b>The Mentor:</b> Treat it as final. Improve only what you can defend, and confirm what, if anything, stays negotiable afterwards.</p></article><article class="sample" style="--sc:var(--wa-yellow)"><p class="s-meta">TN-09 · Pursuit &amp; Procurement</p><h3>The Pre-Qualification (PQQ)</h3><p><b>Post-mortem:</b> Disqualified because your company registration renewal stamp was blue instead of black.</p><p><b>The Mentor:</b> Keep a master PQQ file with all standard answers, certificates and references ready to go.</p></article><article class="sample" style="--sc:var(--wa-pink)"><p class="s-meta">HS-32 · Relationships</p><h3>The Business Card</h3><p><b>Post-mortem:</b> Hands over a card with the old job title, the old company and a mobile number that now belongs to someone in Leeds.</p><p><b>The Mentor:</b> Write where you met them on the back before it goes in the pocket, and send the first email within 48 hours.</p></article><article class="sample" style="--sc:var(--wa-peach)"><p class="s-meta">SL-39 · Communication</p><h3>The LinkedIn Post After the Networking Event</h3><p><b>Post-mortem:</b> Posts a selfie, tags 19 people and says ‘Exciting times ahead!’ Nobody knows what happened. #Inspiring #Success #Community #HappySunday to all my friends</p><p><b>The Mentor:</b> Post only if you can name one thing you learned or one person you will follow up with; tag them, say why and skip the selfie.</p></article><article class="sample" style="--sc:var(--wa-peach)"><p class="s-meta">SL-32 · Communication</p><h3>The Excel</h3><p><b>Post-mortem:</b> One person understands the model. That person goes on vacation.</p><p><b>The Mentor:</b> Use it for what it is good at – numbers.</p></article><article class="sample" style="--sc:var(--wa-mint)"><p class="s-meta">CR-12 · Delivery/Project</p><h3>The Bid-to-Delivery Handover</h3><p><b>Post-mortem:</b> Operations have just found the catch: we have signed a contract to deliver a nuclear reactor in six months for the price of a supermarket parking lot.</p><p><b>The Mentor:</b> Do it properly – involve delivery in the bid, and hand over with full context.</p></article><article class="sample" style="--sc:var(--wa-lilac)"><p class="s-meta">PN-04 · Commercial/Legal</p><h3>Contract Negotiation</h3><p><b>Post-mortem:</b> You concede on liability, indemnity and payment terms to win the job, then spend the next two years regretting it.</p><p><b>The Mentor:</b> Set must-haves and nice-to-haves and empower negotiators with clear limits.</p></article><article class="sample" style="--sc:var(--wa-sky)"><p class="s-meta">MA-16 · Universal Business Development</p><h3>The Project References</h3><p><b>Post-mortem:</b> The client contact listed has retired, moved to a remote island to enjoy a bon vivant lifestyle and refuses to pick up reference calls.</p><p><b>The Mentor:</b> Keep references current: check the contact still works there, still thinks well of you and knows a call is coming before you list them.</p></article><article class="sample" style="--sc:var(--wa-sky)"><p class="s-meta">MA-42 · Universal Business Development</p><h3>The Lost Bid</h3><p><b>Post-mortem:</b> You lose the bid, skip the debrief, blame the client and repeat the same mistakes on the next tender.</p><p><b>The Mentor:</b> Debrief promptly, capture buyer feedback, update positioning and competitor intelligence and maintain a professional relationship.</p></article></div></details></section>
   <footer class="foot"><p class="credits"><b>How it was made.</b> Developed with AI assistance; the idea, design and editorial content are the author’s.</p><p class="foot-line">250 cards, 50 dealt per game · 33 Principles · One square, the Award, is the only sure thing</p></footer>
